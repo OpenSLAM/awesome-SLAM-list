@@ -358,6 +358,7 @@ Yali Li a,b, Shengjin Wang a,b,n, Qi Tian c, Xiaoqing Ding a,b
 
 <a name="Others"></a>
 # Others
+- [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai)
 - [awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
 - [awesome-maching-learning](https://github.com/josephmisiti/awesome-machine-learning)
 
